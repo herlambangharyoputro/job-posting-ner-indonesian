@@ -1,0 +1,15 @@
+﻿token,ner_tag,freq
+/,N,5126
+Officer,N,2290
+Staff,N,2290
+Junior,N,2036
+Level,N,2036
+Entry,N,2036
+Coordinator,N,527
+Supervisor,N,527
+Manager,N,471
+Assistant,N,228
+GM,N,15
+CEO,N,15
+Senior,N,15
+Director,N,15
